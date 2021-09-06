@@ -17,13 +17,15 @@ How this component is represented in Unity is shown below:
 
 **Repository:** The AJAN service needs the URL of the RDF triplestore to be used in which agent templates are stored in order to create an agent. The name of this repository is "Agents" by default. The URL for a locally running AJAN system would be: "http://localhost:8090/rdf4j/repositories/agents".
 
-**Report:** The Report field is required if debug information of the individual agent is to be displayed in the **AJAN-editor**. However, the AJAN-editor and the ReportServer.js belonging to the editor must be running for this.
+**Report:** The Report field is required if debug information of the individual agent is to be displayed in the [**AJAN-editor**](https://github.com/aantakli/AJAN-editor). However, the AJAN-editor and the [reportService.js](https://github.com/aantakli/AJAN-editor/blob/master/reportService.js) belonging to the editor must be running for this. This debug information can be viewed in the AJAN-editor as shown below:
+
+![](https://github.com/aantakli/AJAN-MOSIM-unity/blob/main/images/Agent-Instance.png)
 
 **Docker:** If AJAN is run via Docker, this parameter must be selected so that the appropriate host addresses (in case of locally used addresses) are adapted for Docker.
 
 **AgentTemplate:** If the AJAN-service is executed with its RDF Triplestore, the "Get Available Agent Templates" button can be used to read out all available agent templates (see chapter [Agent Template](https://github.com/aantakli/AJAN-service/wiki/AJAN-Agent-Template)) or types and select them via the **AgentTemplate** dropdown menu.
 
-**Capability:** The capability to be specified is agent template specific and only possible after successfully selecting an agent template. Here, the capability must be specified with which the general or desired behavior of the agent is to be executed. The capability to be used can be found out in the AJAN-editor as shown below.
+**Capability:** The capability to be specified is agent template specific and only possible after successfully selecting an agent template. Here, the capability must be specified with which the general or desired behavior of the agent is to be executed. The capability to be used can be found out in the AJAN-editor as shown below. The Execute Capability is implemented accordingly by the Execute Endpoint.
 
 ![Capability name of AJAN Endpoint](https://github.com/aantakli/AJAN-MOSIM-unity/blob/main/images/Agent-Capability.png)
 
