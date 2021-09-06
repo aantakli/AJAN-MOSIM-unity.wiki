@@ -15,7 +15,7 @@ How this component is represented in Unity is shown below:
 
 **AgentCLPort:** By default, an agent uses three ports in MOSIM to receive events from the **CoSimulator**. Accordingly, a start port must be specified for each agent. AJAN itself takes this and creates three ports. If the AgentCLPort starts with e.g. 8083, 8083, 8084 and 8085 are blocked by AJAN for communication with the CoSimulator.
 
-**The AJAN service needs the URL of the RDF triplestore to be used in which agent templates are stored in order to create an agent. The name of this repository is "Agents" by default. The URL for a locally running AJAN system would be: "http://localhost:8090/rdf4j/repositories/agents".
+**Repository:** The AJAN service needs the URL of the RDF triplestore to be used in which agent templates are stored in order to create an agent. The name of this repository is "Agents" by default. The URL for a locally running AJAN system would be: "http://localhost:8090/rdf4j/repositories/agents".
 
 **Report:** The Report field is required if debug information of the individual agent is to be displayed in the **AJAN-editor**. However, the AJAN-editor and the ReportServer.js belonging to the editor must be running for this.
 
