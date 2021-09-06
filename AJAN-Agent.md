@@ -23,7 +23,7 @@ How this component is represented in Unity is shown below:
 
 **AgentTemplate:** If the AJAN-service is executed with its RDF Triplestore, the "Get Available Agent Templates" button can be used to read out all available agent templates (see chapter [Agent Template](https://github.com/aantakli/AJAN-service/wiki/AJAN-Agent-Template)) or types and select them via the **AgentTemplate** dropdown menu.
 
-**Capability:** The capability to be specified is agent template specific and only possible after successfully selecting an agent template. Here, the capability must be specified with which the general or desired behavior of the agent is to be executed.
+**Capability:** The capability to be specified is agent template specific and only possible after successfully selecting an agent template. Here, the capability must be specified with which the general or desired behavior of the agent is to be executed. The capability to be used can be found out in the AJAN-editor as shown below.
 
 ![Capability name of AJAN Endpoint](https://github.com/aantakli/AJAN-MOSIM-unity/blob/main/images/Agent-Capability.png)
 
