@@ -2,4 +2,5 @@
 * [AJAN Agent](https://github.com/aantakli/AJAN-MOSIM-unity/wiki/AJAN-Agent)
 * [Sync AJAN](https://github.com/aantakli/AJAN-MOSIM-unity/wiki/Sync-AJAN)
 * [Avatar Behavior](https://github.com/aantakli/AJAN-MOSIM-unity/wiki/Avatar-Behavior)
+* [AJAN Event](https://github.com/aantakli/AJAN-MOSIM-unity/wiki/AJAN-Event)
 * [MMISceneObject RDF](https://github.com/aantakli/AJAN-MOSIM-unity/wiki/MMISceneObject-RDF)
