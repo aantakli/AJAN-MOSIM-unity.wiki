@@ -21,8 +21,8 @@ How this component is represented in Unity is shown below:
 
 **Docker:** If AJAN is run via Docker, this parameter must be selected so that the appropriate host addresses (in case of locally used addresses) are adapted for Docker.
 
-**AgentTemplate:** If the AJAN-service is executed with its RDF Triplestore, the "Get Available Agent Templates" button can be used to read out all available agent templates or types and select them via the **AgentTemplate** dropdown menu.
+**AgentTemplate:** If the AJAN-service is executed with its RDF Triplestore, the "Get Available Agent Templates" button can be used to read out all available agent templates (see chapter [Agent Template](https://github.com/aantakli/AJAN-service/wiki/AJAN-Agent-Template)) or types and select them via the **AgentTemplate** dropdown menu.
 
-**The capability to be specified is agent template specific and only possible after successfully selecting an agent template. Here, the capability must be specified with which the general or desired behavior of the agent is to be executed.
+**Capability:** The capability to be specified is agent template specific and only possible after successfully selecting an agent template. Here, the capability must be specified with which the general or desired behavior of the agent is to be executed.
 
 **TaskList Editor:** If the AJAN agent is to query the HLTE for task lists in order to be able to process them, this is the case with the MOSIMAgent, for example, this check mark must be set. Accordingly, however, the appropriate HLTE component must be available in the scene graph.
