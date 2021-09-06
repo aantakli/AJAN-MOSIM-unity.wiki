@@ -25,4 +25,6 @@ How this component is represented in Unity is shown below:
 
 **Capability:** The capability to be specified is agent template specific and only possible after successfully selecting an agent template. Here, the capability must be specified with which the general or desired behavior of the agent is to be executed.
 
+![Capability name of AJAN Endpoint](https://github.com/aantakli/AJAN-MOSIM-unity/blob/main/images/Agent-Capability.png)
+
 **TaskList Editor:** If the AJAN agent is to query the HLTE for task lists in order to be able to process them, this is the case with the MOSIMAgent, for example, this check mark must be set. Accordingly, however, the appropriate HLTE component must be available in the scene graph.
