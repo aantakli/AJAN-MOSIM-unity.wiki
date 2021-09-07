@@ -1,6 +1,12 @@
 ![](https://github.com/aantakli/AJAN-MOSIM-unity/blob/main/images/MMISceneObject-RDF.png)
 
-This component can be used to attach additional RDF information to an MSceneObject for AJAN based behavior execution. This RDF information is read by the **[MOSIM Get Scene](https://github.com/aantakli/AJAN-service/wiki/MOSIM-Plugin)** Node when an AJAN agent is executed and stored in the respective agent knowledge as described in the [**MSceneObject RDF**](https://github.com/aantakli/AJAN-service/wiki/MSceneObject-RDF) chapter.
+This component can be used to attach additional RDF information to an MSceneObject for AJAN based behavior execution. This RDF information is read by the **[MOSIM Get Scene](https://github.com/aantakli/AJAN-service/wiki/MOSIM-Plugin)** Node when an AJAN agent is executed and stored in the respective agent knowledge as described in the [**MSceneObject RDF**](https://github.com/aantakli/AJAN-service/wiki/MSceneObject-RDF) chapter. In addition to RDF parameters, a SPARQL-BT can also be assigned to an MSceneObject, so that if the AJAN Agent is to interact with this MSceneObject, it can use this SPARQL-BT for this purpose. The SPARQL-BT to be used can be created with the AJAN-editor and then exported.
+
+This component requires the following information, each of which is optional:
+
+**Select A Breakdown:** This button opens a dialog to select a SPARQL-BT to be attached to this MSceneObject. IMPORTANT: The SPARQL-BT to be used must be exported with the AJAN-editor.
+
+**The property field can be used to define a string that represents a property of an MSceneObject. The said string is translated at the end as URL or prefixed with `http://www.dfki.de/mosim-ns#`. Example: Property = `angle`; URL = `http://www.dfki.de/mosim-ns#angle`.
 
 #### MSceneObject resource example stored in the Agent Knowledge
 
