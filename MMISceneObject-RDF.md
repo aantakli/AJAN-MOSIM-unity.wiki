@@ -1,6 +1,6 @@
 ![](https://github.com/aantakli/AJAN-MOSIM-unity/blob/main/images/MMISceneObject-RDF.png)
 
-[MSceneObject RDF](https://github.com/aantakli/AJAN-service/wiki/MSceneObject-RDF)
+This component can be used to attach additional RDF information to an MSceneObject for AJAN based behavior execution. This RDF information is read by the **[MOSIM Get Scene](https://github.com/aantakli/AJAN-service/wiki/MOSIM-Plugin)** Node when an AJAN agent is executed and stored in the respective agent knowledge as described in the [**MSceneObject RDF**](https://github.com/aantakli/AJAN-service/wiki/MSceneObject-RDF) chapter.
 
 #### MSceneObject resource example stored in the Agent Knowledge
 
