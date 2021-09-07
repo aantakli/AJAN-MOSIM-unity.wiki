@@ -6,6 +6,7 @@
 
 ```rdf
 @prefix mosim: <http://www.ajan.de/mosim-ns#> .
+@prefix bt: <http://www.ajan.de/behavior/bt-ns#> .
 
 _:abce # MSceneObject Instance URI
 	rdf:type mosim:MSceneObject ;
@@ -24,12 +25,19 @@ _:abce # MSceneObject Instance URI
 		rdf:type mosim:MConstraint ;
 		mosim:id "1" ;
 		mosim:object "lllll2342e4bl33333jnfoip556454577jfgh446hj4..." ] ;
-
-	# Additional RDF based on RDF MSceneObject.Property["RDF"] -----------------------
-
-	mosim:angle "60" ; # 
-	mosim:repetitions "5" ; 
+	# --------------------------------------------------------
+	# Additional RDF based on RDF MSceneObject.Property["RDF"] 
+	# --------------------------------------------------------
+	mosim:angle "60" ;
+	mosim:repetitions "5" ;
 	bt:behavior <http://localhost:8090/rdf4j/repositories/behaviors#BT_78195248-6206-4669-9611-5532da39a055> .
+
+# ---------------------------------------------------------------------------------------------
+# Behavior Definition based on the file C:Users/Andre_Antakli/Downloads/TurnBehavior_bt (4).ttl
+# ---------------------------------------------------------------------------------------------
+
+<http://localhost:8090/rdf4j/repositories/behaviors#BT_78195248-6206-4669-9611-5532da39a055> rdf:type bt:Root ;
+	# additional information ...
 
 ```
 
