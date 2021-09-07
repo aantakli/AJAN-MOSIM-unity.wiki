@@ -6,7 +6,13 @@ This component requires the following information, each of which is optional:
 
 **Select A Breakdown:** This button opens a dialog to select a SPARQL-BT to be attached to this MSceneObject. IMPORTANT: The SPARQL-BT to be used must be exported with the AJAN-editor.
 
-**Property:** The property field can be used to define a string that represents a property of an MSceneObject. The said string is translated at the end as URL or prefixed with `http://www.dfki.de/mosim-ns#`. Example: Property = `angle`; URL = `http://www.dfki.de/mosim-ns#angle`.
+**Property:** The Property field (which represents a RDF predicate) can be used to define a string that represents a property of an MSceneObject. The said string is translated at the end as URL or prefixed with `http://www.dfki.de/mosim-ns#`. Example: Property = `angle`; URL = `http://www.dfki.de/mosim-ns#angle`.
+
+**Value:** The Value field (which represents a RDF literal) can be used to specify the value of a previously defined property. This is represented as a string in the RDF record.
+
+**Add RDF Property:** The Add RDF Property button translates a **Property-Value** pair as an RDF triple and adds it to this component. As mentioned, a Property represents an RDF Predicate and the Value represents an RDF Literal. To create an RDF triple the subject is `http://www.dfki.de/mosim-ns#This` which is replaced by the Get Scene Node with the URL of this MScneObject.
+
+**Clear Properties:** The Clear Properties button removes all the properties added to these components.
 
 #### MSceneObject resource example stored in the Agent Knowledge
 
