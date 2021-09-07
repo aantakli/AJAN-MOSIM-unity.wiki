@@ -14,6 +14,8 @@ This component requires the following information, each of which is optional:
 
 **Clear Properties:** The Clear Properties button removes all the properties added to these components.
 
+MSceneObject example with added SPARQL-BT and Properties is shown below:
+
 #### MSceneObject resource example stored in the Agent Knowledge
 
 ```rdf
