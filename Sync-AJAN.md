@@ -1,6 +1,12 @@
 ![](https://github.com/aantakli/AJAN-MOSIM-unity/blob/main/images/Sync-AJAN.png)
 
-To simplify the creation of a SPARQL-BT for MOSIM this component can be used. This component synchronizes all MSceneObjects contained in the Unity scene with an AJAN repository. This gives you the possibility to select a MSceneObject needed for the execution of a MMU directly in the UI without knowing the ID of the MSceneObject.
+To simplify the creation of a SPARQL-BT for MOSIM this component can be used. This component synchronizes all MSceneObjects contained in the Unity scene with an AJAN repository. So that said data can be read and synchronized with a repository, the following information is required from this script:
+
+**MMISettings:** MMISettings is needed to read out the said information.
+
+**Repository:** The address of the RDF Triplestore repository to be used is defined in this field. By default, the following URL is used by AJAN-editor: `http://localhost:8090/rdf4j/repositories/dummy_knowledge`
+
+This gives you the possibility to select a MSceneObject needed for the execution of a MMU directly in the UI without knowing the ID of the MSceneObject.
 
 ![](https://github.com/aantakli/AJAN-MOSIM-unity/blob/main/images/MSceneObjects-Dropdown.png)
 
@@ -19,9 +25,3 @@ WHERE {
 }
 
 ```
-
-So that said data can be read and synchronized with a repository, the following information is required from this script:
-
-**MMISettings:** MMISettings is needed to read out the said information.
-
-**Repository:** The address of the RDF Triplestore repository to be used is defined in this field. By default, the following URL is used by AJAN-editor: `http://localhost:8090/rdf4j/repositories/dummy_knowledge`
