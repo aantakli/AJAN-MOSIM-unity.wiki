@@ -6,7 +6,7 @@ This component requires the following information, each of which is optional:
 
 **Select A Breakdown:** This button opens a dialog to select a SPARQL-BT to be attached to this MSceneObject. IMPORTANT: The SPARQL-BT to be used must be exported with the AJAN-editor.
 
-**The property field can be used to define a string that represents a property of an MSceneObject. The said string is translated at the end as URL or prefixed with `http://www.dfki.de/mosim-ns#`. Example: Property = `angle`; URL = `http://www.dfki.de/mosim-ns#angle`.
+**Property:** The property field can be used to define a string that represents a property of an MSceneObject. The said string is translated at the end as URL or prefixed with `http://www.dfki.de/mosim-ns#`. Example: Property = `angle`; URL = `http://www.dfki.de/mosim-ns#angle`.
 
 #### MSceneObject resource example stored in the Agent Knowledge
 
