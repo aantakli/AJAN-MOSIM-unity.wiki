@@ -6,7 +6,7 @@ To simplify the creation of a SPARQL-BT for MOSIM this component can be used. Th
 
 **Repository:** The address of the RDF Triplestore repository to be used is defined in this field. By default, the following URL is used by AJAN-editor: `http://localhost:8090/rdf4j/repositories/dummy_knowledge`
 
-This gives you the possibility to select a MSceneObject needed for the execution of a MMU directly in the UI without knowing the ID of the MSceneObject.
+This gives you the possibility to select a MSceneObject needed for the execution of a MMU directly in the UI without knowing the ID of the MSceneObject via a dropdown menu (see red frame in the following picture).
 
 ![](https://github.com/aantakli/AJAN-MOSIM-unity/blob/main/images/MSceneObjects-Dropdown.png)
 
